@@ -1,0 +1,23 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="50" cy="50" r="46" fill="#0f172a" stroke="#ffffff" stroke-width="2" />
+  <!-- Central pillar of scales -->
+  <line x1="50" y1="20" x2="50" y2="65" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" />
+  <line x1="42" y1="65" x2="58" y2="65" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" />
+  
+  <!-- Balance beam -->
+  <path d="M26 32 C38 27, 62 27, 74 32" stroke="#ffffff" stroke-width="4.5" fill="none" stroke-linecap="round" />
+  
+  <!-- Left pan strings and pan -->
+  <line x1="26" y1="32" x2="18" y2="50" stroke="#ffffff" stroke-width="1.5" />
+  <line x1="26" y1="32" x2="34" y2="50" stroke="#ffffff" stroke-width="1.5" />
+  <path d="M16 50 H36 C36 56, 16 56, 16 50 Z" fill="#ffffff" />
+  
+  <!-- Right pan strings and pan -->
+  <line x1="74" y1="32" x2="66" y2="50" stroke="#ffffff" stroke-width="1.5" />
+  <line x1="74" y1="32" x2="82" y2="50" stroke="#ffffff" stroke-width="1.5" />
+  <path d="M64 50 H84 C84 56, 64 56, 64 50 Z" fill="#ffffff" />
+
+  <!-- Advocate collar bands (hanging at the bottom center) -->
+  <rect x="45" y="52" width="4.5" height="11" fill="#ffffff" rx="0.5" />
+  <rect x="51.5" y="52" width="4.5" height="11" fill="#ffffff" rx="0.5" />
+</svg>
