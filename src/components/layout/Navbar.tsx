@@ -22,7 +22,7 @@ export function Navbar() {
       return "/about";
     }
     if (label === "Team") {
-      return "/team";
+      return "/teams";
     }
     if (label === "Services") {
       return "/services";

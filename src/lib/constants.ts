@@ -41,7 +41,6 @@ export const SERVICES = [
 export const DETAILED_SERVICES = [
   {
     id: "Corporate Services",
-    icon: "Scale",
     title: "Corporate compliance and legal advisory",
     description: "One line description for service1.",
     pointers: [
@@ -58,7 +57,6 @@ export const DETAILED_SERVICES = [
   },
   {
     id: "Audit Services",
-    icon: "Building2",
     title: "Audit Services",
     description: "Independent audits and assurance",
     pointers: [
@@ -74,7 +72,6 @@ export const DETAILED_SERVICES = [
   },
   {
     id: "Corporate Finance",
-    icon: "Shield",
     title: "Corporate Finance",
     description: "Strategic funding and financial planning",
     pointers: [
@@ -88,7 +85,6 @@ export const DETAILED_SERVICES = [
   },
   {
     id: "SERVICES FOR NON-RESIDENTS",
-    icon: "Gavel",
     title: "SERVICES FOR NON-RESIDENTS",
     description: "NRI taxation and regulatory support",
     pointers: [
@@ -104,7 +100,6 @@ export const DETAILED_SERVICES = [
   },
   {
     id: "ACCOUNTING SERVICES",
-    icon: "FileText",
     title: "ACCOUNTING SERVICES",
     description: "Accurate bookkeeping and reporting",
     pointers: [
@@ -119,7 +114,6 @@ export const DETAILED_SERVICES = [
   },
   {
     id: "PAYROLL",
-    icon: "Globe",
     title: "PAYROLL",
     description: "End-to-end payroll management",
     pointers: [
@@ -136,7 +130,6 @@ export const DETAILED_SERVICES = [
   },
   {
     id: "BENEFITS OF OUTSOURCING",
-    icon: "Scale",
     title: "BENEFITS OF OUTSOURCING",
     description: "Efficient support for business operations",
     pointers: [
@@ -152,7 +145,6 @@ export const DETAILED_SERVICES = [
   },
   {
     id: "INCOME TAX",
-    icon: "Building2",
     title: "INCOME TAX",
     description: "Tax planning and compliance",
     pointers: [
@@ -172,7 +164,6 @@ export const DETAILED_SERVICES = [
   },
   {
     id: "GST",
-    icon: "Shield",
     title: "GST",
     description: "GST filing and advisory",
     pointers: [
@@ -190,7 +181,6 @@ export const DETAILED_SERVICES = [
   },
   {
     id: "CORPORATE GOVERNANCE",
-    icon: "Gavel",
     title: "CORPORATE GOVERNANCE",
     description: "Transparency, compliance, and accountability",
     pointers: [
@@ -206,7 +196,6 @@ export const DETAILED_SERVICES = [
   },
   {
     id: "TAX DEDUCTED AT SOURCE (TDS)",
-    icon: "FileText",
     title: "TAX DEDUCTED AT SOURCE (TDS)",
     description: "TDS compliance and return filing",
     pointers: [
@@ -233,12 +222,12 @@ export const TEAM = [
     email: "Preeti jain Email address",
   },
   {
-    name: "CA Deepak Jain",
+    name: "CA Deepak Kumar Jain",
     role: "Role",
     image:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOEAAADhCAMAAAAJbSJIAAAAVFBMVEXM1t1ld4bO2N9idIO+ydFmeIdtf43J09ujsLpzhJKuusPG0dhgc4LDzdWptr+grbeJmKR2h5S0wMmAkJ2HlqKOnKiaqLOUoq2BkZ2zv8i6xc6tucSAlA2PAAAGvElEQVR4nO2d2ZajIBBAY6GIGvctsf//Pwc13UkmSxstpLTrPsz0yZP3FAIFUhwODMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDMMwDGMHuGL7UfDprfwodkfiyN+XppaLiyRt2qw6lWV5qrK2SZMi9vchqS0KVZe59DzPESOO/lvmZa2Kw+Yl4eCqKhjUnHsG0aBS7mHLjgBdG3iPdjeWXtB2m40j+EXmHV/Z/Vgevazwt+io22crX0bvPpKy3WBbhSjMJ/mNjnkYbU3RbeRxol/PUTau7Uf+DP0GTg3gJYz6bbT90J8Qnj7SGzmFth97KnAI8xmCjpOHW+lvdB8zy1DkZ9uPPgnoZgr2it0Ggghu/kknes8xd8krQnSaG8Ehiif642IzP4JDFBvftsF7IJRLQqiDKEPSQQS3XCaoFUvSr6LfeAsFHcej3E7hHCwN4TAqkg0ixPViv546pqoIIUIIdRADsp1NXGMIasU6tq3yApwQDkG0rfIUiFoUv56W5sxm/oz7f/QM3LbMM/x0+Vj4jZcSHBMhrrBCqINYURwwioUz0jtDSXHRJsUT1IqpbZ1H/HJZ2nTPsST3IkKH2Ej7ZkpuPQMUpqBWVOQMa8xGqptpTc3QRxvuR0RO7EUE98NV/F8NPWKpPoS4glqRWAoFC5fYHjk2tAwPGbphZlvpDohQx/vBsCSVQYGLlPxeEQGprgY65K6070xJzWogxMsNv/FIdaag0AUdh9S8DRoDhqSGC0BaR7xF0JqZZgYMK9tSt/iLtkVfGFIaECFevKn2zJDQahS4yLnTYEhpT3/B5xfvDAkN+X/AsECflvYT04IN1wNld/vRkNBuN5xRF0svhpKU4e5juP/3cP+G+x8P9z9r2/3M20z2dCK1c2EiAya1JAx4n9JcaQk10r+w1nY2sF5KaErzJ1b1DezMEPtqH1p0Q1IdzZ/YA46QM0QhaTVSrYi8CXzMiAkeIMEdL7yEnGGMml6InNK0+8Luv01EOBB0I0jzaJBC28sXniKVOV2AGC2FEhnBt7Bn7vnfB8Gc5nmL/mt9lGFfyDSyrfKKuEV4FYXXUj0UpHFrZ/EJS6emXD+iP5+38JQs4bN5AxC1v1akeSt4JHrk6QqACiZXbXnwE4HaQMEh6Go5q6kKR9aEFvLfAFFSfe6o/aqEegv9AeKkzr0PGqsQXl4ntLuYe+AQn9NqKPP1ayWsoeBXlZ7jrZRuuaA7jLhQbZVLT3eQT0z7n3S368m8alURb7M0HfiR24WqqU9lHsifintj1T0Z5OWpblTYudEmi5mN9OUffT/Sol1xDsNEo/p/wvBcdFot8v3DHkpEXhwudT2v5T334MYwDMMwDLNDdl6SXf/nf3P9aQcM6UXsdkWYqLQZSVUSFp0bbz+x6Ivpx2OGqBPEoSp7v37TV2TX6eGYHfa157dqCRB1SZOVgbzkvv9l+PoHGZRZk3TRFh119Io0G9Yw3q3UDNl+nqXF1m4RuJbTn7TQtrUC+zp8YR08uSzg7YKbE9ThNgIJh1iVzozNC3F0SkV/SRF8t5lebf4xlHnjEl94c9P5fhfHlPL2oavKxZvAwisVUUeIwgxpHz8jeVNCfx3J4i3ui6LTX1xiW+g/4JAsb6A3jl6Z0OpVIW7Rvy9tKW22QVEiNdAbRackc3YNIpwvhR4cZUqkw3ExvhN6qui1JMaNLkNvoT+KTkagGO15zoUr0znZvtQDvgycrbxF5F9230WsAtdvFO2Wvk6MC/aKyb4FbSoildGfomjphNBagtbexcJwL3qnmFuoft0ZOL79RvG09tCPdVnHdNb+dNhvDM1FXyFWvn4GlJFs4q2iXPNsN3J58qmK661sQIR4DcIHitVq6SI0xvKlt4arVcOELwttdFCUK+UZrtmM8B2nVXJ+jJvH5rLOkIF1Bm8Oq5zbW30yc88Kl10llrqZESFN54rgrjrhfqJ4MnwG2lf2upkRw4egUY+kz8P0QXbUsgIzFU0WI0AuDTHT0GRBCSAQQk1qzBCwr8uZh8iN5RjwZVtuRJiagIOPftXKPI6ZoQEDMG/HW4KQhnaHjVzxMA9DqbCJEp7zEKWR+TfYnXPfouffJoLo202b7qkN9DUEpqRXjExOCTVSM80U/NZ23nSL16J/hgqulVXgV4gKvZnCmcSc9BuR49dvVdK21R1SIfthXiuOA3qlHkpjRY8eL3AFYc1d+ymIHHv2TWk07MFeOAWbmxXP8RrUEVF3NLRCqIOI29UQG+97kMd8IxdYLAP5+gsyCxhXsJcywpU/n/kd4U3cSvwHjt9qw+hwVl0AAAAASUVORK5CYII=",
     bio: "Profile description for deepak Jain. ",
     expertise: ["Area1", "Area2", "Area3", "Area4"],
-    email: "Deepak jain email address",
+    email: "Deepak Kumar jain email address",
   },
   {
     name: "Adv. Gracy Jain ",

@@ -68,7 +68,7 @@ export function Footer() {
       return "/about";
     }
     if (label === "Our Team" || label === "Team") {
-      return "/team";
+      return "/teams";
     }
     if (label === "Services") {
       return "/services";

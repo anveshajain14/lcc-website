@@ -32,7 +32,7 @@ export function Team() {
               className="group overflow-hidden rounded-2xl bg-white shadow-card transition hover:shadow-card-hover"
               data-cursor-hover
             >
-              <Link href="/team" className="block h-full w-full">
+              <Link href="/teams" className="block h-full w-full">
                 <div className="relative aspect-[4/4] overflow-hidden">
                   <Image
                     src={member.image}

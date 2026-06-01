@@ -73,7 +73,6 @@ export default function TeamPage() {
               className="space-y-16 md:space-y-24"
             >
               {TEAM.map((member, index) => {
-                const isEven = index % 2 === 0;
                 return (
                   <motion.div
                     key={member.name}
@@ -82,7 +81,7 @@ export default function TeamPage() {
                   >
                     <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
                       {/* Image Card Column */}
-                      <div className={`lg:col-span-4 ${isEven ? 'lg:order-first' : 'lg:order-last'}`}>
+                      <div className={`lg:col-span-4`}>
                         <div className="relative aspect-[4/5] w-full overflow-hidden rounded-2xl shadow-md border border-slate-100 bg-slate-50">
                           <Image
                             src={member.image}
