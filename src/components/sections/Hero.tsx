@@ -176,7 +176,7 @@ Helping businesses and individuals navigate legal matters with confidence and cl
           >
             {/* Brand */}
             <h3 className="font-[family-name:var(--font-manrope)] text-[14px] font-black tracking-wider text-slate-950 uppercase leading-none text-center">
-              Legal Care Consultants
+              Legal Campus Consultancy
             </h3>
             
             {/* Symbols */}
